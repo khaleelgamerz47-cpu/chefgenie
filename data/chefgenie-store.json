@@ -1,0 +1,2258 @@
+{
+  "users": [
+    {
+      "id": "usr-16572d3efb22",
+      "name": "Aditya Angadi",
+      "email": "adityaangadi1710@gmail.com",
+      "passwordHash": "060c2c172f25354d20859bdd7b906b0d:1ce02bcb1435aa33190e660b59280d39fe208fc33ea6dc4f1e5f8d853ac967499ea0c84ca1c343dda44dd0c6384d9f38010965248b8eb99f90f3713dc0d503c8",
+      "role": "admin",
+      "createdAt": "2026-12-29T05:15:59.702Z",
+      "lastActiveAt": "2026-12-29T09:36:35.404Z"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "rec-veg-pulao",
+      "slug": "vegetable-pulao",
+      "title": "Aromatic Vegetable Pulao",
+      "description": "Long-grain basmati rice gently steamed with seasonal vegetables, whole warming spices, saffron strands, and caramelized onions.",
+      "cuisine": "Indian",
+      "category": "Dinner",
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free",
+        "Vegan Option"
+      ],
+      "allergens": [
+        "Dairy"
+      ],
+      "prepTime": 10,
+      "cookTime": 20,
+      "totalTime": 30,
+      "servings": 4,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 2.1,
+      "imageUrl": "/src/assets/images/recipe_vegetable_pulao_1798520477795.jpg",
+      "accentTone": "#166534",
+      "ingredients": [
+        {
+          "name": "Basmati rice",
+          "quantity": "1.5 cups",
+          "category": "Grains"
+        },
+        {
+          "name": "Mixed carrots and green peas",
+          "quantity": "1.5 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Red onion",
+          "quantity": "1 large, thinly sliced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Ghee or neutral oil",
+          "quantity": "2 tbsp",
+          "category": "Dairy"
+        },
+        {
+          "name": "Whole garam masala (bay leaf, cloves, cardamom)",
+          "quantity": "1 tbsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Saffron strands",
+          "quantity": "1 pinch",
+          "category": "Spices"
+        },
+        {
+          "name": "Fresh cilantro",
+          "quantity": "1/4 cup",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Salt",
+          "quantity": "1.25 tsp",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Rinse basmati rice thoroughly until the water runs mostly clear, then soak for 15 minutes and drain.",
+        "Warm ghee in a heavy-bottomed pot over medium heat. Bloom bay leaf, green cardamom, cloves, and cumin until fragrant.",
+        "Saute sliced onion until deeply golden and caramelized; reserve a quarter for garnish.",
+        "Add carrots, green peas, and salt; stir-fry 2 minutes to lightly coat in spiced fat.",
+        "Fold in drained rice gently so grains stay intact, pour in 2.75 cups warm water, and drizzle saffron soaked in 2 tbsp warm water.",
+        "Cover tightly and simmer on low heat for 14 minutes. Rest off heat 5 minutes, fluff with a fork, and finish with cilantro and crispy onions."
+      ],
+      "nutrition": {
+        "calories": 325,
+        "protein": 7,
+        "carbs": 58,
+        "fat": 7,
+        "fiber": 4.5,
+        "sodiumMg": 480,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Always soak aged basmati rice to achieve separate, elongated grains.",
+        "Swap ghee for cold-pressed coconut oil or olive oil to make the dish fully vegan."
+      ],
+      "ratingAvg": 4.8,
+      "ratingCount": 42,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-paneer-tikka",
+      "slug": "paneer-tikka-masala",
+      "title": "Charred Paneer Tikka Masala",
+      "description": "Golden-seared paneer cubes folded into a velvety tomato, cashew, and roasted-spice gravy finished with fresh coriander.",
+      "cuisine": "Indian",
+      "category": "Dinner",
+      "dietaryTags": [
+        "Vegetarian",
+        "High-Protein",
+        "Gluten-Free"
+      ],
+      "allergens": [
+        "Dairy",
+        "Tree Nuts"
+      ],
+      "prepTime": 15,
+      "cookTime": 25,
+      "totalTime": 40,
+      "servings": 4,
+      "difficulty": "Medium",
+      "estimatedCostPerServing": 3.4,
+      "imageUrl": "/src/assets/images/recipe_paneer_tikka_1798520480296.jpg",
+      "accentTone": "#9a3412",
+      "ingredients": [
+        {
+          "name": "Paneer",
+          "quantity": "350 g, cubed",
+          "category": "Dairy"
+        },
+        {
+          "name": "Greek yogurt or hung curd",
+          "quantity": "1/2 cup",
+          "category": "Dairy"
+        },
+        {
+          "name": "Ripe tomatoes",
+          "quantity": "4 medium, pureed",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Yellow onion",
+          "quantity": "1 large, finely diced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Cashews",
+          "quantity": "2 tbsp, soaked",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Ginger-garlic paste",
+          "quantity": "1.5 tbsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Kashmiri chili powder & garam masala",
+          "quantity": "2 tsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Heavy cream",
+          "quantity": "3 tbsp",
+          "category": "Dairy",
+          "optional": true
+        },
+        {
+          "name": "Fresh coriander",
+          "quantity": "3 tbsp",
+          "category": "Vegetables"
+        }
+      ],
+      "instructions": [
+        "Toss paneer cubes with yogurt, half the ginger-garlic paste, chili powder, and a pinch of salt. Rest 15 minutes.",
+        "Sear marinated paneer in a hot skillet or grill pan for 2–3 minutes per side until lightly charred; set aside.",
+        "In the same pan, soften finely diced onion until translucent, then stir in remaining ginger-garlic paste and spices.",
+        "Add tomato puree and blended soaked cashews. Simmer gently for 10 minutes until glossy and thickened.",
+        "Fold in seared paneer and simmer 3 minutes on low heat so cubes absorb the masala without turning tough.",
+        "Finish with crushed kasuri methi, a light swirl of cream, and chopped coriander."
+      ],
+      "nutrition": {
+        "calories": 410,
+        "protein": 21,
+        "carbs": 18,
+        "fat": 28,
+        "fiber": 3.2,
+        "sodiumMg": 540,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "For a nut-free gravy, replace soaked cashews with sunflower seeds or an extra half onion pureed after browning.",
+        "Use extra-firm pressed tofu instead of paneer for a plant-based protein version."
+      ],
+      "ratingAvg": 4.9,
+      "ratingCount": 68,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-med-bowl",
+      "slug": "mediterranean-chickpea-quinoa-bowl",
+      "title": "Mediterranean Chickpea & Quinoa Bowl",
+      "description": "Warm spiced chickpeas, fluffy quinoa, blistered zucchini, crisp cucumber, cherry tomatoes, and lemon-tahini dressing.",
+      "cuisine": "Mediterranean",
+      "category": "Lunch",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "High-Fiber"
+      ],
+      "allergens": [
+        "Sesame"
+      ],
+      "prepTime": 10,
+      "cookTime": 20,
+      "totalTime": 30,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 3.1,
+      "imageUrl": "/src/assets/images/recipe_mediterranean_bowl_1798520478827.jpg",
+      "accentTone": "#155e75",
+      "ingredients": [
+        {
+          "name": "Quinoa",
+          "quantity": "3/4 cup, rinsed",
+          "category": "Grains"
+        },
+        {
+          "name": "Cooked chickpeas",
+          "quantity": "1.5 cups",
+          "category": "Grains"
+        },
+        {
+          "name": "Zucchini",
+          "quantity": "1 medium, sliced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "quantity": "1 cup, halved",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Cucumber",
+          "quantity": "1 small, diced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Avocado",
+          "quantity": "1 ripe, sliced",
+          "category": "Fruits"
+        },
+        {
+          "name": "Tahini",
+          "quantity": "2 tbsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Lemon",
+          "quantity": "1 whole",
+          "category": "Fruits"
+        },
+        {
+          "name": "Smoked paprika & cumin",
+          "quantity": "1.5 tsp",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Simmer rinsed quinoa in 1.5 cups salted water for 14 minutes, then fluff and keep warm.",
+        "Toss chickpeas and sliced zucchini with olive oil, cumin, smoked paprika, and salt. Pan-roast 8 minutes until lightly charred.",
+        "Whisk tahini with fresh lemon juice, 2 tbsp warm water, and a pinch of garlic powder until silky.",
+        "Assemble bowls with warm quinoa, roasted chickpeas, zucchini, crisp cucumber, halved tomatoes, and avocado slices.",
+        "Drizzle generously with lemon-tahini dressing and scatter fresh parsley or mint."
+      ],
+      "nutrition": {
+        "calories": 465,
+        "protein": 16,
+        "carbs": 54,
+        "fat": 21,
+        "fiber": 11.5,
+        "sodiumMg": 360,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Swap tahini for lemon-herb Greek yogurt if avoiding sesame.",
+        "Prepare extra quinoa to speed up mid-week lunches."
+      ],
+      "ratingAvg": 4.7,
+      "ratingCount": 35,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-veg-poha",
+      "slug": "vegetable-poha",
+      "title": "Classic Vegetable Poha",
+      "description": "Light flattened rice tempered with mustard seeds, curry leaves, turmeric, crunchy roasted peanuts, pomegranate, and lime.",
+      "cuisine": "Indian",
+      "category": "Breakfast",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Quick"
+      ],
+      "allergens": [
+        "Peanuts"
+      ],
+      "prepTime": 8,
+      "cookTime": 10,
+      "totalTime": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 1.25,
+      "imageUrl": "/src/assets/images/recipe_vegetable_poha_1798520480209.jpg",
+      "accentTone": "#a16207",
+      "ingredients": [
+        {
+          "name": "Thick poha (flattened rice)",
+          "quantity": "1.5 cups",
+          "category": "Grains"
+        },
+        {
+          "name": "Onion",
+          "quantity": "1 small, finely chopped",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Carrot & green peas",
+          "quantity": "1/2 cup",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Peanuts",
+          "quantity": "2 tbsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Mustard seeds & curry leaves",
+          "quantity": "1 tsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Turmeric powder",
+          "quantity": "1/2 tsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Fresh lime",
+          "quantity": "1 wedge",
+          "category": "Fruits"
+        },
+        {
+          "name": "Pomegranate arils",
+          "quantity": "2 tbsp",
+          "category": "Fruits",
+          "optional": true
+        }
+      ],
+      "instructions": [
+        "Rinse thick poha gently in a colander for 20 seconds and let drain completely so grains soften without turning mushy.",
+        "Toast peanuts in 1 tsp oil until crisp and remove. Add mustard seeds, curry leaves, and green chili.",
+        "Saute chopped onion, diced carrot, and peas until tender-crisp, then stir in turmeric and salt.",
+        "Fold in softened poha and cook covered on low heat for 3 minutes.",
+        "Remove from heat, finish with fresh lime juice, roasted peanuts, cilantro, and pomegranate arils."
+      ],
+      "nutrition": {
+        "calories": 255,
+        "protein": 6,
+        "carbs": 42,
+        "fat": 7,
+        "fiber": 3.8,
+        "sodiumMg": 310,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "For a peanut-free bowl, replace peanuts with toasted pumpkin seeds or roasted chana dal."
+      ],
+      "ratingAvg": 4.8,
+      "ratingCount": 51,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-potato-tomato-curry",
+      "slug": "homestyle-potato-tomato-curry",
+      "title": "Homestyle Potato Tomato Curry",
+      "description": "Comforting one-pot aloo tamatar curry simmered with cumin, turmeric, ginger, and ripe plum tomatoes in 20 minutes.",
+      "cuisine": "Indian",
+      "category": "Dinner",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Budget-Friendly",
+        "Quick"
+      ],
+      "allergens": [],
+      "prepTime": 6,
+      "cookTime": 14,
+      "totalTime": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 1.4,
+      "accentTone": "#b45309",
+      "ingredients": [
+        {
+          "name": "Potatoes",
+          "quantity": "3 medium, diced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Ripe tomatoes",
+          "quantity": "3 medium, chopped",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Onion",
+          "quantity": "1 medium, chopped",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Cumin seeds",
+          "quantity": "1 tsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Turmeric & coriander powder",
+          "quantity": "1.5 tsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Neutral cooking oil",
+          "quantity": "1.5 tbsp",
+          "category": "Other groceries"
+        }
+      ],
+      "instructions": [
+        "Heat oil and crackle cumin seeds, then saute onions until lightly golden.",
+        "Add chopped tomatoes, turmeric, coriander powder, and salt; cook until tomatoes soften completely.",
+        "Toss in diced potatoes and 1 cup warm water. Cover and simmer until fork-tender, about 12 minutes.",
+        "Lightly mash 3–4 potato cubes into the gravy to thicken naturally and garnish with cilantro."
+      ],
+      "nutrition": {
+        "calories": 280,
+        "protein": 6,
+        "carbs": 46,
+        "fat": 8,
+        "fiber": 6,
+        "sodiumMg": 420,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Serve alongside steamed basmati rice, jeera rice, or warm roti."
+      ],
+      "ratingAvg": 4.6,
+      "ratingCount": 29,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-dal-tadka",
+      "slug": "yellow-dal-tadka",
+      "title": "Quick Yellow Dal Tadka",
+      "description": "Protein-rich split yellow lentils simmered velvety soft and topped with sizzling garlic-cumin tempering.",
+      "cuisine": "Indian",
+      "category": "Dinner",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan Option",
+        "Gluten-Free",
+        "High-Protein",
+        "Budget-Friendly",
+        "Quick"
+      ],
+      "allergens": [],
+      "prepTime": 5,
+      "cookTime": 15,
+      "totalTime": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 1.15,
+      "accentTone": "#ca8a04",
+      "ingredients": [
+        {
+          "name": "Moong or toor dal",
+          "quantity": "1 cup",
+          "category": "Grains"
+        },
+        {
+          "name": "Tomato",
+          "quantity": "1 medium, chopped",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Garlic cloves",
+          "quantity": "4 cloves, sliced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Cumin seeds & turmeric",
+          "quantity": "1.5 tsp",
+          "category": "Spices"
+        },
+        {
+          "name": "Lemon juice",
+          "quantity": "1 tbsp",
+          "category": "Fruits"
+        }
+      ],
+      "instructions": [
+        "Rinse yellow lentils and pressure-cook or simmer with turmeric and 3 cups water until creamy.",
+        "In a small skillet, sizzle cumin seeds, sliced garlic, and diced tomato in 1 tbsp oil or ghee.",
+        "Pour hot tempering over cooked dal, simmer 2 minutes, adjust salt, and brighten with lemon juice."
+      ],
+      "nutrition": {
+        "calories": 245,
+        "protein": 14,
+        "carbs": 36,
+        "fat": 5,
+        "fiber": 8.5,
+        "sodiumMg": 390,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Red split lentils (masoor dal) cook in just 12 minutes without a pressure cooker."
+      ],
+      "ratingAvg": 4.8,
+      "ratingCount": 44,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-chana-masala",
+      "slug": "spiced-chana-masala",
+      "title": "Weeknight Chana Masala",
+      "description": "Hearty chickpeas braised with toasted cumin, coriander, ginger, onion, and tangy amchur or lemon juice.",
+      "cuisine": "Indian",
+      "category": "Lunch",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "High-Fiber",
+        "High-Protein",
+        "Quick"
+      ],
+      "allergens": [],
+      "prepTime": 5,
+      "cookTime": 15,
+      "totalTime": 20,
+      "servings": 3,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 1.6,
+      "accentTone": "#991b1b",
+      "ingredients": [
+        {
+          "name": "Chickpeas",
+          "quantity": "2 cups cooked",
+          "category": "Grains"
+        },
+        {
+          "name": "Onion",
+          "quantity": "1 medium, minced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Tomatoes",
+          "quantity": "2 medium, pureed",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Ginger & garlic",
+          "quantity": "1 tbsp",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Chana masala spice blend",
+          "quantity": "2 tsp",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Saute minced onion in oil until golden brown, then add ginger-garlic paste and spice blend.",
+        "Pour in pureed tomatoes and simmer until oil separates lightly around the edges.",
+        "Add chickpeas with 1/2 cup cooking water, simmer 10 minutes, and finish with lemon juice."
+      ],
+      "nutrition": {
+        "calories": 310,
+        "protein": 13,
+        "carbs": 47,
+        "fat": 8,
+        "fiber": 10.5,
+        "sodiumMg": 460,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Mash a spoonful of chickpeas into the sauce for rich body without cream."
+      ],
+      "ratingAvg": 4.7,
+      "ratingCount": 38,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-lemon-herb-salmon",
+      "slug": "lemon-herb-sheet-pan-salmon",
+      "title": "Lemon Herb Sheet-Pan Salmon",
+      "description": "Oven-roasted omega-rich salmon fillets alongside blistered broccoli and baby potatoes with bright dill and lemon.",
+      "cuisine": "Continental",
+      "category": "Dinner",
+      "dietaryTags": [
+        "Gluten-Free",
+        "High-Protein",
+        "Low-Carb"
+      ],
+      "allergens": [
+        "Fish"
+      ],
+      "prepTime": 10,
+      "cookTime": 18,
+      "totalTime": 28,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 6.2,
+      "accentTone": "#0f766e",
+      "ingredients": [
+        {
+          "name": "Salmon fillets",
+          "quantity": "2 fillets (300 g)",
+          "category": "Meat and seafood"
+        },
+        {
+          "name": "Broccoli florets",
+          "quantity": "2 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Baby potatoes",
+          "quantity": "200 g, halved",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Lemon",
+          "quantity": "1 sliced",
+          "category": "Fruits"
+        },
+        {
+          "name": "Olive oil & dried dill",
+          "quantity": "2 tbsp",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Preheat oven to 210°C (410°F). Toss halved baby potatoes with olive oil and roast 10 minutes.",
+        "Add broccoli florets and salmon fillets brushed with lemon, olive oil, garlic, salt, and dill.",
+        "Roast 12–14 minutes until salmon flakes effortlessly with a fork."
+      ],
+      "nutrition": {
+        "calories": 470,
+        "protein": 36,
+        "carbs": 24,
+        "fat": 25,
+        "fiber": 4,
+        "sodiumMg": 410,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Substitute salmon with extra-firm marinated tofu slabs for a plant-based bake."
+      ],
+      "ratingAvg": 4.8,
+      "ratingCount": 27,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-tofu-stir-fry",
+      "slug": "ginger-sesame-tofu-stir-fry",
+      "title": "Ginger Sesame Tofu Stir-Fry",
+      "description": "Crisp seared tofu tossed with bell peppers, snap peas, broccoli, ginger-garlic soy glaze, and brown rice.",
+      "cuisine": "East Asian",
+      "category": "Dinner",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "High-Protein",
+        "Quick"
+      ],
+      "allergens": [
+        "Soy",
+        "Sesame"
+      ],
+      "prepTime": 10,
+      "cookTime": 12,
+      "totalTime": 22,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 2.7,
+      "accentTone": "#3f6212",
+      "ingredients": [
+        {
+          "name": "Extra-firm tofu",
+          "quantity": "280 g, cubed",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Bell pepper & broccoli",
+          "quantity": "2.5 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Fresh ginger & garlic",
+          "quantity": "1.5 tbsp",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Low-sodium soy sauce or tamari",
+          "quantity": "2 tbsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Toasted sesame oil",
+          "quantity": "1 tsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Cooked brown rice",
+          "quantity": "2 cups",
+          "category": "Grains"
+        }
+      ],
+      "instructions": [
+        "Pat tofu dry and pan-sear in a lightly oiled wok until golden on multiple sides.",
+        "Add broccoli and bell pepper; stir-fry on high heat 3 minutes until crisp-tender.",
+        "Stir in ginger, garlic, soy sauce, and a splash of water. Toss 1 minute, finish with sesame oil, and serve over warm brown rice."
+      ],
+      "nutrition": {
+        "calories": 390,
+        "protein": 21,
+        "carbs": 44,
+        "fat": 14,
+        "fiber": 7,
+        "sodiumMg": 620,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Use certified gluten-free tamari instead of regular soy sauce to make it gluten-free."
+      ],
+      "ratingAvg": 4.7,
+      "ratingCount": 31,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-spinach-pasta",
+      "slug": "garlic-spinach-cherry-tomato-pasta",
+      "title": "Garlic Spinach & Tomato Whole-Wheat Pasta",
+      "description": "Bright weeknight Italian pasta tossed with blistered cherry tomatoes, baby spinach, garlic olive oil, and basil.",
+      "cuisine": "Italian",
+      "category": "Lunch",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan Option",
+        "Quick",
+        "Budget-Friendly"
+      ],
+      "allergens": [
+        "Gluten"
+      ],
+      "prepTime": 5,
+      "cookTime": 13,
+      "totalTime": 18,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 2,
+      "accentTone": "#1e3a5f",
+      "ingredients": [
+        {
+          "name": "Whole-wheat penne",
+          "quantity": "180 g",
+          "category": "Grains"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "quantity": "1.5 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Baby spinach",
+          "quantity": "3 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Garlic cloves",
+          "quantity": "3 cloves, sliced",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Olive oil & chili flakes",
+          "quantity": "2 tbsp",
+          "category": "Other groceries"
+        }
+      ],
+      "instructions": [
+        "Boil pasta in salted water until al dente, reserving 1/2 cup starchy pasta water.",
+        "Warm olive oil with sliced garlic and chili flakes; blister cherry tomatoes until jammy.",
+        "Toss in baby spinach until wilted, add drained pasta and pasta water, and emulsify vigorously off heat."
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": 14,
+        "carbs": 64,
+        "fat": 13,
+        "fiber": 8,
+        "sodiumMg": 290,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Add toasted white beans for an extra 10g protein per bowl."
+      ],
+      "ratingAvg": 4.6,
+      "ratingCount": 24,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-black-bean-tacos",
+      "slug": "roasted-veggie-black-bean-tacos",
+      "title": "Roasted Veggie & Black Bean Tacos",
+      "description": "Smoky cumin black beans, charred corn, bell peppers, and lime-avocado crema tucked into warm corn tortillas.",
+      "cuisine": "Mexican",
+      "category": "Lunch",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "High-Fiber",
+        "Quick"
+      ],
+      "allergens": [],
+      "prepTime": 8,
+      "cookTime": 12,
+      "totalTime": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 2.25,
+      "accentTone": "#065f46",
+      "ingredients": [
+        {
+          "name": "Black beans",
+          "quantity": "1.25 cups cooked",
+          "category": "Grains"
+        },
+        {
+          "name": "Corn tortillas",
+          "quantity": "6 small",
+          "category": "Grains"
+        },
+        {
+          "name": "Bell pepper & red onion",
+          "quantity": "1.5 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Avocado",
+          "quantity": "1 small",
+          "category": "Fruits"
+        },
+        {
+          "name": "Lime & cumin",
+          "quantity": "1 whole lime, 1 tsp cumin",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Char sliced bell peppers and onions in a dry hot skillet, then warm black beans with cumin and lime.",
+        "Mash avocado with fresh lime juice and a pinch of sea salt.",
+        "Warm corn tortillas and assemble with spiced beans, charred veggies, avocado crema, and cilantro."
+      ],
+      "nutrition": {
+        "calories": 385,
+        "protein": 13,
+        "carbs": 58,
+        "fat": 12,
+        "fiber": 12,
+        "sodiumMg": 370,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Corn tortillas keep this dish naturally gluten-free."
+      ],
+      "ratingAvg": 4.7,
+      "ratingCount": 19,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-berry-oat-parfait",
+      "slug": "greek-yogurt-oat-berry-bowl",
+      "title": "Protein Yogurt & Berry Oat Bowl",
+      "description": "Chilled Greek yogurt layered with rolled oats, mixed berries, chia seeds, and toasted almonds for steady morning energy.",
+      "cuisine": "Continental",
+      "category": "Breakfast",
+      "dietaryTags": [
+        "Vegetarian",
+        "High-Protein",
+        "Quick",
+        "Gluten-Free"
+      ],
+      "allergens": [
+        "Dairy",
+        "Tree Nuts"
+      ],
+      "prepTime": 5,
+      "cookTime": 0,
+      "totalTime": 5,
+      "servings": 1,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 2.15,
+      "accentTone": "#6d28d9",
+      "ingredients": [
+        {
+          "name": "Plain Greek yogurt",
+          "quantity": "3/4 cup",
+          "category": "Dairy"
+        },
+        {
+          "name": "Rolled oats",
+          "quantity": "1/3 cup",
+          "category": "Grains"
+        },
+        {
+          "name": "Mixed berries",
+          "quantity": "3/4 cup",
+          "category": "Fruits"
+        },
+        {
+          "name": "Chia seeds",
+          "quantity": "1 tbsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Sliced almonds",
+          "quantity": "1 tbsp",
+          "category": "Other groceries"
+        }
+      ],
+      "instructions": [
+        "Spoon Greek yogurt into a chilled bowl and swirl in chia seeds.",
+        "Top with rolled oats, fresh berries, and toasted almonds.",
+        "Optionally drizzle 1 tsp honey or maple syrup right before serving."
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": 22,
+        "carbs": 39,
+        "fat": 11,
+        "fiber": 8,
+        "sodiumMg": 95,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Swap dairy yogurt for unsweetened soy skyr and pumpkin seeds for a vegan nut-free breakfast."
+      ],
+      "ratingAvg": 4.8,
+      "ratingCount": 22,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-roasted-makhana",
+      "slug": "spiced-roasted-makhana",
+      "title": "Spiced Roasted Fox Nuts (Makhana)",
+      "description": "Crisp slow-toasted lotus seeds lightly tossed with turmeric, roasted cumin, and cracked black pepper.",
+      "cuisine": "Indian",
+      "category": "Snack",
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Low-Calorie",
+        "Quick"
+      ],
+      "allergens": [],
+      "prepTime": 2,
+      "cookTime": 8,
+      "totalTime": 10,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 0.95,
+      "accentTone": "#52525b",
+      "ingredients": [
+        {
+          "name": "Makhana (fox nuts)",
+          "quantity": "2 cups",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Olive oil or ghee",
+          "quantity": "1 tsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Turmeric, cumin & black pepper",
+          "quantity": "1 tsp",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Dry-roast fox nuts in a wide pan over medium-low heat for 6 minutes until crisp and snappy.",
+        "Turn heat low, drizzle oil, sprinkle spices and salt, and toss evenly for 1 minute."
+      ],
+      "nutrition": {
+        "calories": 130,
+        "protein": 4,
+        "carbs": 22,
+        "fat": 3,
+        "fiber": 2.5,
+        "sodiumMg": 180,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Store completely cooled in an airtight jar for up to 5 days."
+      ],
+      "ratingAvg": 4.5,
+      "ratingCount": 16,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "rec-chicken-tikka-wrap",
+      "slug": "grilled-chicken-herb-wrap",
+      "title": "Herb-Grilled Chicken & Hummus Wrap",
+      "description": "Lean spiced grilled chicken wrapped with crisp greens, cucumber ribbons, pickled onions, and creamy hummus.",
+      "cuisine": "Middle Eastern",
+      "category": "Lunch",
+      "dietaryTags": [
+        "High-Protein",
+        "Quick"
+      ],
+      "allergens": [
+        "Gluten",
+        "Sesame"
+      ],
+      "prepTime": 8,
+      "cookTime": 12,
+      "totalTime": 20,
+      "servings": 2,
+      "difficulty": "Easy",
+      "estimatedCostPerServing": 3.85,
+      "accentTone": "#475569",
+      "ingredients": [
+        {
+          "name": "Chicken breast strips",
+          "quantity": "260 g",
+          "category": "Meat and seafood"
+        },
+        {
+          "name": "Whole-wheat flatbread",
+          "quantity": "2 wraps",
+          "category": "Grains"
+        },
+        {
+          "name": "Hummus",
+          "quantity": "4 tbsp",
+          "category": "Other groceries"
+        },
+        {
+          "name": "Cucumber & mixed greens",
+          "quantity": "2 cups",
+          "category": "Vegetables"
+        },
+        {
+          "name": "Sumac, cumin & paprika",
+          "quantity": "1.5 tsp",
+          "category": "Spices"
+        }
+      ],
+      "instructions": [
+        "Season chicken strips with olive oil, cumin, paprika, salt, and sear 4–5 minutes until cooked through.",
+        "Spread hummus across warmed flatbreads, layer greens, cucumber, and warm chicken.",
+        "Roll tightly, slice diagonally, and serve fresh."
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": 35,
+        "carbs": 38,
+        "fat": 14,
+        "fiber": 7,
+        "sodiumMg": 510,
+        "sourceLabel": "Reference Estimate"
+      },
+      "tips": [
+        "Use lettuce wraps for a low-carb alternative."
+      ],
+      "ratingAvg": 4.7,
+      "ratingCount": 28,
+      "source": "ChefGenie Built-in Collection",
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "title": "maggie recipe",
+      "summary": "",
+      "messageCount": 6,
+      "createdAt": "2026-12-29T09:36:50.812Z",
+      "updatedAt": "2026-12-29T09:38:04.257Z"
+    },
+    {
+      "id": "conv-ae6edd47b442",
+      "userId": "usr-16572d3efb22",
+      "title": "pasta recipe",
+      "summary": "",
+      "messageCount": 2,
+      "createdAt": "2026-12-29T05:17:38.154Z",
+      "updatedAt": "2026-12-29T05:19:13.455Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-968365ec0f7d",
+      "conversationId": "conv-ae6edd47b442",
+      "userId": "usr-16572d3efb22",
+      "role": "user",
+      "content": "pasta recipe",
+      "createdAt": "2026-12-29T05:17:38.154Z"
+    },
+    {
+      "id": "msg-da14855076f7",
+      "conversationId": "conv-ae6edd47b442",
+      "userId": "usr-16572d3efb22",
+      "role": "user",
+      "content": "How to cook pasta",
+      "createdAt": "2026-12-29T05:19:13.455Z"
+    },
+    {
+      "id": "msg-4b97cd8e7429",
+      "conversationId": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "role": "user",
+      "content": "maggie recipe",
+      "createdAt": "2026-12-29T09:36:50.812Z"
+    },
+    {
+      "id": "msg-4ac84cdb71ea",
+      "conversationId": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "role": "assistant",
+      "content": "Strict Document-Only Mode is active, and you have not uploaded a recipe document yet. Please upload your recipe file (DOCX, PDF, TXT, or MD) using the **Upload Document** button above—or turn off Strict Mode to browse the built-in catalog.",
+      "citations": [],
+      "recipeCards": [],
+      "toolTraces": [],
+      "agentUsed": "Document-Only Recipe Assistant",
+      "groundingLabel": "Uploaded Documents",
+      "createdAt": "2026-12-29T09:36:50.814Z"
+    },
+    {
+      "id": "msg-d1ac567da818",
+      "conversationId": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "role": "user",
+      "content": "maggie recipe",
+      "createdAt": "2026-12-29T09:37:03.907Z"
+    },
+    {
+      "id": "msg-687e07a0e635",
+      "conversationId": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "role": "assistant",
+      "content": "Here are the Maggi recipes included in the provided document:\n\n1. **Classic Masala Maggi** (2 servings | 10 minutes | Easy)\n2. **Vegetable Maggi** (2 servings | 15 minutes | Easy)\n3. **Cheese Maggi** (2 servings | 10 minutes | Easy)\n4. **Spicy Schezwan Maggi** (2 servings | 12 minutes | Easy)\n\nPlease let me know which specific Maggi recipe you would like the ingredients and step-by-step instructions for!",
+      "citations": [
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 1,
+          "section": "Section 1",
+          "chunkId": "doc-dc84f2fdd574-p1-c1",
+          "excerpt": "RECIPE COLLECTION\n18 Easy & Delicious Recipes\nMaggi • Pasta • Paneer • Dal\nA practical, point-wise cooking guide with ingredients, preparation and step-by-step instructions.\nContents\nSection 1 – Maggi (4 recipes)\nSection 2 – Pasta (3 recipes)\nSection 3 – Paneer (6 recipes)\nSectio...",
+          "score": 0.45,
+          "scope": "user"
+        },
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 8,
+          "section": "Section 8",
+          "chunkId": "doc-dc84f2fdd574-p8-c2",
+          "excerpt": "dd cooked dal and simmer for 4–5 minutes. General Cooking and Food-Safety Tips\nRead the full recipe before starting and prepare all ingredients in advance.",
+          "score": 0.44,
+          "scope": "user"
+        },
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 9,
+          "section": "Section 9",
+          "chunkId": "doc-dc84f2fdd574-p9-c1",
+          "excerpt": "ts. Note: Recipe quantities are approximate and can be adjusted for taste, serving size and ingredient availability.",
+          "score": 0.44,
+          "scope": "user"
+        },
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 1,
+          "section": "Section 1",
+          "chunkId": "doc-dc84f2fdd574-p1-c2",
+          "excerpt": "on 2 – Pasta (3 recipes)\nSection 3 – Paneer (6 recipes)\nSection 4 – Dal (5 recipes)\nGeneral cooking and food-safety tips SECTION 1 – MAGGI\n1. Classic Masala Maggi\n2 servings | 10 minutes | Easy\nIngredients\n2 packets Maggi noodles with tastemaker\n2 cups water (adjust for preferred...",
+          "score": 0.43,
+          "scope": "user"
+        }
+      ],
+      "recipeCards": [],
+      "toolTraces": [],
+      "agentUsed": "Document-Only Recipe Assistant",
+      "groundingLabel": "Uploaded Documents",
+      "createdAt": "2026-12-29T09:37:10.627Z"
+    },
+    {
+      "id": "msg-fd3f13ce5a58",
+      "conversationId": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "role": "user",
+      "content": "3.",
+      "createdAt": "2026-12-29T09:38:02.681Z"
+    },
+    {
+      "id": "msg-7ee8bd5690f7",
+      "conversationId": "conv-a5416fbbc031",
+      "userId": "usr-16572d3efb22",
+      "role": "assistant",
+      "content": "### 3. Cheese Maggi\n**2 servings | 10 minutes | Easy**\n\n#### Ingredients\n* 2 packets Maggi noodles with tastemaker\n* 2 cups water\n* 1 tsp butter\n* ¼ cup grated cheese\n* 2 tbsp milk (optional)\n* A pinch of chilli flakes or black pepper (optional)\n\n#### Preparation and Cooking Method\n* Bring water to a boil in a pan.\n* Add noodles and tastemaker; cook for 2 minutes.\n* Stir in butter and milk, if using.\n* Add grated cheese and mix until melted and creamy.\n* Cook briefly until the noodles reach your preferred consistency. Avoid overcooking.\n* Finish with chilli flakes or pepper and serve immediately.",
+      "citations": [
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 1,
+          "section": "Section 1",
+          "chunkId": "doc-dc84f2fdd574-p1-c1",
+          "excerpt": "RECIPE COLLECTION\n18 Easy & Delicious Recipes\nMaggi • Pasta • Paneer • Dal\nA practical, point-wise cooking guide with ingredients, preparation and step-by-step instructions.\nContents\nSection 1 – Maggi (4 recipes)\nSection 2 – Pasta (3 recipes)\nSection 3 – Panee...",
+          "score": 1,
+          "scope": "user"
+        },
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 1,
+          "section": "Section 1",
+          "chunkId": "doc-dc84f2fdd574-p1-c2",
+          "excerpt": "on 2 – Pasta (3 recipes)\nSection 3 – Paneer (6 recipes)\nSection 4 – Dal (5 recipes)\nGeneral cooking and food-safety tips SECTION 1 – MAGGI\n1. Classic Masala Maggi\n2 servings | 10 minutes | Easy\nIngredients\n2 packets Maggi noodles with tastemaker\n2 cups water (...",
+          "score": 1,
+          "scope": "user"
+        },
+        {
+          "documentId": "doc-dc84f2fdd574",
+          "documentName": "ChefGenie_18_Recipes (1)",
+          "pageNumber": 2,
+          "section": "Section 2",
+          "chunkId": "doc-dc84f2fdd574-p2-c1",
+          "excerpt": "pinch of chilli flakes or black pepper (optional)\nPreparation and cooking method\nBring water to a boil in a pan.\nAdd noodles and tastemaker; cook for 2 minutes.\nStir in butter and milk, if using.\nAdd grated cheese and mix until melted and creamy.\nCook briefly...",
+          "score": 1,
+          "scope": "user"
+        }
+      ],
+      "recipeCards": [],
+      "toolTraces": [],
+      "agentUsed": "Document-Only Recipe Assistant",
+      "groundingLabel": "Uploaded Documents",
+      "createdAt": "2026-12-29T09:38:04.257Z"
+    }
+  ],
+  "userPreferences": [
+    {
+      "userId": "usr-16572d3efb22",
+      "dietaryPreference": "Vegetarian",
+      "cuisinePreferences": [
+        "Indian",
+        "Mediterranean"
+      ],
+      "allergies": [],
+      "fitnessGoal": "Balanced Nutrition",
+      "dailyCalorieTarget": 2000,
+      "maxCookingTime": 35,
+      "weeklyBudget": 65,
+      "currency": "USD",
+      "defaultServings": 2,
+      "skillLevel": "Beginner",
+      "updatedAt": "2026-12-29T09:36:58.247Z",
+      "strictDocumentOnly": true,
+      "strictDocumentId": "doc-dc84f2fdd574"
+    }
+  ],
+  "savedRecipes": [],
+  "mealPlans": [],
+  "groceryLists": [],
+  "pantryIngredients": [],
+  "documents": [
+    {
+      "id": "doc-dc84f2fdd574",
+      "userId": null,
+      "scope": "public",
+      "title": "ChefGenie_18_Recipes (1)",
+      "fileName": "ChefGenie_18_Recipes (1).docx",
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "fileSizeBytes": 42284,
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "status": "indexed",
+      "ocrApplied": false,
+      "pageCount": 9,
+      "chunkCount": 14,
+      "embeddingModel": "local-lexical-hash-v1",
+      "vectorDimension": 256,
+      "rawTextPreview": "RECIPE COLLECTION\n18 Easy & Delicious Recipes\nMaggi • Pasta • Paneer • Dal\nA practical, point-wise cooking guide with ingredients, preparation and step-by-step instructions.\nContents\nSection 1 – Maggi (4 recipes)\nSection 2 – Pasta (3 recipes)\nSection 3 – Paneer (6 recipes)\nSection 4 – Dal (5 recipes)\nGeneral cooking and food-safety tips\n\nSECTION 1 – MAGGI\n1. Classic Masala Maggi\n2 servings | 10 minutes | Easy\nIngredi",
+      "createdAt": "2026-12-29T09:36:58.055Z",
+      "updatedAt": "2026-12-29T09:36:58.055Z",
+      "trainedRecipeCount": 18,
+      "trainedRecipeTitles": [
+        "Classic Masala Maggi",
+        "Vegetable Maggi",
+        "Cheese Maggi",
+        "Spicy Schezwan Maggi",
+        "Creamy White Sauce Pasta",
+        "Tomato Red Sauce Pasta",
+        "Vegetable Masala Pasta",
+        "Paneer Butter Masala",
+        "Kadai Paneer",
+        "Palak Paneer",
+        "Paneer Bhurji",
+        "Chilli Paneer (Dry)",
+        "Paneer Tikka",
+        "Dal Tadka",
+        "Dal Fry",
+        "Dal Makhani",
+        "Moong Dal",
+        "Masoor Dal"
+      ]
+    },
+    {
+      "id": "doc-indian-guide",
+      "userId": null,
+      "scope": "public",
+      "title": "Indian Cooking Guide",
+      "fileName": "indian-cooking-guide.txt",
+      "mimeType": "text/plain",
+      "fileSizeBytes": 1900,
+      "cuisine": "Indian",
+      "recipeCategory": "Technique & Classics",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "status": "indexed",
+      "ocrApplied": false,
+      "pageCount": 4,
+      "chunkCount": 4,
+      "embeddingModel": "gemini-embedding-2",
+      "vectorDimension": 256,
+      "rawTextPreview": "[Page 3 — Section 1: Tadka and Spice Tempering]\nTempering (tadka or baghar) unlocks fat-soluble volatile oils in whole spices such as cumin seeds, mustard seeds, cardamom, cloves, and curry leaves. Heat ghee or neutral oil to shimmering temperature, add sturdy whole seeds first until they crackle, then lower heat before adding ground spices like turmeric and Kashmiri chili powder to prevent scorching and bitterness.\n",
+      "createdAt": "2026-12-29T05:09:15.409Z",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "doc-traditional-rice",
+      "userId": null,
+      "scope": "public",
+      "title": "Traditional Rice Recipes",
+      "fileName": "traditional-rice-recipes.txt",
+      "mimeType": "text/plain",
+      "fileSizeBytes": 950,
+      "cuisine": "Indian",
+      "recipeCategory": "Grains & Rice",
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "status": "indexed",
+      "ocrApplied": false,
+      "pageCount": 2,
+      "chunkCount": 2,
+      "embeddingModel": "gemini-embedding-2",
+      "vectorDimension": 256,
+      "rawTextPreview": "[Page 4 — Section 4: Soaking, Ratio and Dum Finishing]\nFor fragrant Hyderabadi-style vegetable biryani, rinse aged basmati rice gently three times to wash away surface starch that causes clumping. Soak for 25 minutes in cool water. The parboil water should taste distinctly salty like mild broth, because rice only absorbs seasoning during boiling. Drizzle ghee and saffron water in radial streaks across the top layer d",
+      "createdAt": "2026-12-29T05:09:15.409Z",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "doc-substitutions",
+      "userId": null,
+      "scope": "public",
+      "title": "Ingredient Substitution Handbook",
+      "fileName": "ingredient-substitution-handbook.txt",
+      "mimeType": "text/plain",
+      "fileSizeBytes": 1314,
+      "cuisine": "Global",
+      "recipeCategory": "Ingredients",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Allergy-Friendly"
+      ],
+      "status": "indexed",
+      "ocrApplied": false,
+      "pageCount": 3,
+      "chunkCount": 3,
+      "embeddingModel": "gemini-embedding-2",
+      "vectorDimension": 256,
+      "rawTextPreview": "[Page 2 — Section 1: Paneer and Dairy Substitutes]\nWhen replacing paneer in curries, tikka, or stir-fries, extra-firm pressed tofu delivers the closest blocky texture and neutral canvas for marinades. Press tofu for 15 minutes and pan-sear until golden before adding to simmering gravy. Halloumi provides a richer, saltier bite with high sear stability for grilled dishes (note: halloumi is dairy-based). For a dairy-fre",
+      "createdAt": "2026-12-29T05:09:15.409Z",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "doc-nutrition-ref",
+      "userId": null,
+      "scope": "public",
+      "title": "Nutrition & Balanced Meal Prep Reference",
+      "fileName": "nutrition-meal-prep-reference.txt",
+      "mimeType": "text/plain",
+      "fileSizeBytes": 1452,
+      "cuisine": "Global",
+      "recipeCategory": "Nutrition",
+      "dietaryTags": [
+        "High-Protein",
+        "High-Fiber",
+        "Balanced"
+      ],
+      "status": "indexed",
+      "ocrApplied": false,
+      "pageCount": 3,
+      "chunkCount": 3,
+      "embeddingModel": "gemini-embedding-2",
+      "vectorDimension": 256,
+      "rawTextPreview": "[Page 1 — Section 1: Macronutrient Targets & Plate Method]\nA balanced everyday plate generally allocates about half the visual area to non-starchy vegetables and fruit, one quarter to quality protein sources (lentils, beans, paneer, tofu, yogurt, eggs, fish, or poultry), and one quarter to fiber-rich complex carbohydrates (quinoa, brown rice, basmati, oats, whole-wheat pasta). Pairing plant iron sources such as lenti",
+      "createdAt": "2026-12-29T05:09:15.409Z",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    }
+  ],
+  "documentChunksMetadata": [
+    {
+      "chunkId": "doc-indian-guide-p3",
+      "documentId": "doc-indian-guide",
+      "documentName": "Indian Cooking Guide",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 3,
+      "section": "Section 1: Tadka and Spice Tempering",
+      "cuisine": "Indian",
+      "recipeCategory": "Technique & Classics",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "text": "Tempering (tadka or baghar) unlocks fat-soluble volatile oils in whole spices such as cumin seeds, mustard seeds, cardamom, cloves, and curry leaves. Heat ghee or neutral oil to shimmering temperature, add sturdy whole seeds first until they crackle, then lower heat before adding ground spices like turmeric and Kashmiri chili powder to prevent scorching and bitterness.",
+      "tokenEstimate": 73,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-indian-guide-p7",
+      "documentId": "doc-indian-guide",
+      "documentName": "Indian Cooking Guide",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 7,
+      "section": "Section 2: Balancing Everyday Curries",
+      "cuisine": "Indian",
+      "recipeCategory": "Technique & Classics",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "text": "A well-balanced homestyle Indian curry relies on four pillars: slow-caramelized onions for sweetness and body, ripe cooked-down tomatoes or yogurt for acidity, toasted spices for aroma, and gentle simmering so moisture binds cleanly with aromatics. When preparing potato tomato curry or dal, mashing a few soft potatoes or lentils thickens the sauce naturally without heavy cream.",
+      "tokenEstimate": 73,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-indian-guide-p12",
+      "documentId": "doc-indian-guide",
+      "documentName": "Indian Cooking Guide",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 12,
+      "section": "Section 4: Traditional Vegetable Biryani",
+      "cuisine": "Indian",
+      "recipeCategory": "Technique & Classics",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "text": "Traditional vegetable biryani follows the dum (steam-sealed) method rather than mixing raw rice and gravy together. Parboil soaked aged basmati rice in salted water infused with bay leaf, star anise, and green cardamom until 70 percent cooked (the grain still snaps slightly in the center). Layer spiced yogurt-marinated vegetables, fresh mint, cilantro, fried caramelized onions (birista), and saffron-infused warm milk or water over the bottom of a heavy vessel, top with parboiled rice, seal tightly with a lid, and steam on very low heat for 18 to 20 minutes. Rest covered for 8 minutes before gently lifting layers vertically.",
+      "tokenEstimate": 129,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-indian-guide-p15",
+      "documentId": "doc-indian-guide",
+      "documentName": "Indian Cooking Guide",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 15,
+      "section": "Section 5: Cooking Basmati Pulao",
+      "cuisine": "Indian",
+      "recipeCategory": "Technique & Classics",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "text": "Unlike layered biryani, vegetable pulao cooks soaked basmati rice directly with sauteed vegetables, whole garam masala, and stock or water in a single pot. Keep the liquid ratio at roughly 1 cup soaked rice to 1.75 cups warm water. Avoid stirring after bringing to a boil so grains remain distinct and fluffy.",
+      "tokenEstimate": 68,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-traditional-rice-p4",
+      "documentId": "doc-traditional-rice",
+      "documentName": "Traditional Rice Recipes",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 4,
+      "section": "Section 4: Soaking, Ratio and Dum Finishing",
+      "cuisine": "Indian",
+      "recipeCategory": "Grains & Rice",
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "text": "For fragrant Hyderabadi-style vegetable biryani, rinse aged basmati rice gently three times to wash away surface starch that causes clumping. Soak for 25 minutes in cool water. The parboil water should taste distinctly salty like mild broth, because rice only absorbs seasoning during boiling. Drizzle ghee and saffron water in radial streaks across the top layer during dum steaming for uniform aroma and dual-toned grains.",
+      "tokenEstimate": 85,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-traditional-rice-p9",
+      "documentId": "doc-traditional-rice",
+      "documentName": "Traditional Rice Recipes",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 9,
+      "section": "Section 6: Quick Weeknight Poha Preparation",
+      "cuisine": "Indian",
+      "recipeCategory": "Grains & Rice",
+      "dietaryTags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "text": "Flattened rice (poha) comes in thin and thick grades. Use thick poha for sauteed vegetable poha so grains keep their structure when folded with onions, turmeric, peas, and curry leaves. Rinse in a fine colander briefly under running water; never leave poha soaking in a bowl. A squeeze of fresh lime after turning off the heat preserves bright citrus aroma and keeps the iron in flattened rice better absorbed.",
+      "tokenEstimate": 90,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-substitutions-p2",
+      "documentId": "doc-substitutions",
+      "documentName": "Ingredient Substitution Handbook",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 2,
+      "section": "Section 1: Paneer and Dairy Substitutes",
+      "cuisine": "Global",
+      "recipeCategory": "Ingredients",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Allergy-Friendly"
+      ],
+      "text": "When replacing paneer in curries, tikka, or stir-fries, extra-firm pressed tofu delivers the closest blocky texture and neutral canvas for marinades. Press tofu for 15 minutes and pan-sear until golden before adding to simmering gravy. Halloumi provides a richer, saltier bite with high sear stability for grilled dishes (note: halloumi is dairy-based). For a dairy-free creamy finish in place of heavy cream, blend soaked cashews with warm water or use light coconut milk in southern and coastal curries.",
+      "tokenEstimate": 102,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-substitutions-p6",
+      "documentId": "doc-substitutions",
+      "documentName": "Ingredient Substitution Handbook",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 6,
+      "section": "Section 3: Nut, Sesame and Gluten Alternatives",
+      "cuisine": "Global",
+      "recipeCategory": "Ingredients",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Allergy-Friendly"
+      ],
+      "text": "For tree-nut allergies, replace cashew thickener in masala gravies with soaked sunflower seeds, pumpkin seeds (pepitas), or pureed caramelized onion and zucchini. For sesame allergies, swap tahini dressing with lemon-garlic Greek yogurt or whipped sunflower seed butter thinned with lemon juice. For gluten-free Asian sauces, substitute conventional soy sauce 1:1 with certified gluten-free tamari or coconut aminos.",
+      "tokenEstimate": 75,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-substitutions-p11",
+      "documentId": "doc-substitutions",
+      "documentName": "Ingredient Substitution Handbook",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 11,
+      "section": "Section 5: Baking and Egg Replacements",
+      "cuisine": "Global",
+      "recipeCategory": "Ingredients",
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Allergy-Friendly"
+      ],
+      "text": "In quick breads, muffins, and pancakes, one egg can be substituted with 1 tablespoon ground flaxseed whisked with 3 tablespoons warm water (rest 5 minutes until gelled), or 1/4 cup unsweetened applesauce for extra moisture.",
+      "tokenEstimate": 46,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-nutrition-ref-p1",
+      "documentId": "doc-nutrition-ref",
+      "documentName": "Nutrition & Balanced Meal Prep Reference",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 1,
+      "section": "Section 1: Macronutrient Targets & Plate Method",
+      "cuisine": "Global",
+      "recipeCategory": "Nutrition",
+      "dietaryTags": [
+        "High-Protein",
+        "High-Fiber",
+        "Balanced"
+      ],
+      "text": "A balanced everyday plate generally allocates about half the visual area to non-starchy vegetables and fruit, one quarter to quality protein sources (lentils, beans, paneer, tofu, yogurt, eggs, fish, or poultry), and one quarter to fiber-rich complex carbohydrates (quinoa, brown rice, basmati, oats, whole-wheat pasta). Pairing plant iron sources such as lentils, spinach, and poha with vitamin C (lime, lemon, bell pepper, tomato) improves non-heme iron absorption.",
+      "tokenEstimate": 88,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-nutrition-ref-p5",
+      "documentId": "doc-nutrition-ref",
+      "documentName": "Nutrition & Balanced Meal Prep Reference",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 5,
+      "section": "Section 3: Protein Density of Everyday Pantry Foods",
+      "cuisine": "Global",
+      "recipeCategory": "Nutrition",
+      "dietaryTags": [
+        "High-Protein",
+        "High-Fiber",
+        "Balanced"
+      ],
+      "text": "Approximate reference estimates per standard portion (values vary by brand and cooking method): cooked lentils provide about 9g protein per 100g; cooked chickpeas provide 8–9g per 100g; firm paneer provides roughly 18g per 100g; extra-firm tofu provides 12–15g per 100g; plain Greek yogurt provides 9–10g per 100g; cooked salmon provides 22–25g per 100g. All generated recipe and meal plan nutrition values are informational estimates, not medically verified clinical measurements.",
+      "tokenEstimate": 90,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-nutrition-ref-p8",
+      "documentId": "doc-nutrition-ref",
+      "documentName": "Nutrition & Balanced Meal Prep Reference",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 8,
+      "section": "Section 4: Food Safety & Refrigeration Timelines",
+      "cuisine": "Global",
+      "recipeCategory": "Nutrition",
+      "dietaryTags": [
+        "High-Protein",
+        "High-Fiber",
+        "Balanced"
+      ],
+      "text": "Cool cooked rice, grains, and stews promptly and refrigerate in shallow airtight containers within 2 hours of cooking. Consume refrigerated cooked rice within 3 days and reheat until steaming hot throughout. Label meal-prepped boxes with date and dish name to minimize waste and maintain pantry rotation.",
+      "tokenEstimate": 60,
+      "createdAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p1-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 1,
+      "section": "Section 1",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "RECIPE COLLECTION\n18 Easy & Delicious Recipes\nMaggi • Pasta • Paneer • Dal\nA practical, point-wise cooking guide with ingredients, preparation and step-by-step instructions.\nContents\nSection 1 – Maggi (4 recipes)\nSection 2 – Pasta (3 recipes)\nSection 3 – Paneer (6 recipes)\nSection 4 – Dal (5 recipes)\nGeneral cooking and food-safety tips",
+      "tokenEstimate": 72,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p1-c2",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 1,
+      "section": "Section 1",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "on 2 – Pasta (3 recipes)\nSection 3 – Paneer (6 recipes)\nSection 4 – Dal (5 recipes)\nGeneral cooking and food-safety tips SECTION 1 – MAGGI\n1. Classic Masala Maggi\n2 servings | 10 minutes | Easy\nIngredients\n2 packets Maggi noodles with tastemaker\n2 cups water (adjust for preferred consistency)\n1 tsp oil or butter\n¼ small onion, finely chopped (optional)\n¼ small tomato, chopped (optional)\nA little coriander, chopped (optional)\nPreparation and cooking method\nHeat oil or butter in a pan. Add onion and sauté for 1–2 minutes, if using.\nAdd tomato and cook until slightly soft.\nPour in the water and bring it to a boil.\nAdd the noodles and tastemaker. Break the noodles if desired.\nCook for about 2–3 minutes, stirring gently, until the noodles are done.\nGarnish with coriander and serve hot.\n2. Vegetable Maggi\n2 servings | 15 minutes | Easy\nIngredients\n2 packets Maggi noodles with tastemaker\n2 cups water\n1 tsp oil\n¼ cup finely chopped carrot\n¼ cup peas\n¼ cup chopped capsicum\n¼ small onion, chopped\nA pinch of black pepper (optional)\nPreparation and cooking method\nHeat oil in a pan. Add onion and sauté briefly.\nAdd carrot, peas and capsicum. Cook for 3–4 minutes; add a splash of water if needed.\nPour in the water and bring it to a boil.\nAdd noodles and tastemaker.\nCook for 2–3 minutes, stirring until the noodles soften and vegetables are cooked but not mushy.\nAdd black pepper if desired and serve hot.\n3. Cheese Maggi\n2 servings | 10 minutes | Easy\nIngredients\n2 packets Maggi noodles with tastemaker\n2 cups water\n1 tsp butter\n¼ cup grated cheese\n2 tbsp milk (optional)\nA",
+      "tokenEstimate": 368,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p2-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 2,
+      "section": "Section 2",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "pinch of chilli flakes or black pepper (optional)\nPreparation and cooking method\nBring water to a boil in a pan.\nAdd noodles and tastemaker; cook for 2 minutes.\nStir in butter and milk, if using.\nAdd grated cheese and mix until melted and creamy.\nCook briefly until the noodles reach your preferred consistency. Avoid overcooking.\nFinish with chilli flakes or pepper and serve immediately.\n4. Spicy Schezwan Maggi\n2 servings | 12 minutes | Easy\nIngredients\n2 packets Maggi noodles with tastemaker\n2 cups water\n1 tsp oil\n1–2 tbsp Schezwan sauce, to taste\n¼ small onion, sliced\n¼ cup capsicum, sliced\n1 tsp soy sauce (optional)\nSpring onion for garnish (optional)\nPreparation and cooking method\nHeat oil in a pan. Add onion and capsicum; stir-fry for 2–3 minutes.\nAdd Schezwan sauce and optional soy sauce. Stir briefly.\nPour in water and bring to a boil.\nAdd noodles and tastemaker. Mix well.\nCook for 2–3 minutes until the noodles are tender and the sauce is evenly distributed.\nGarnish with spring onion and serve hot.",
+      "tokenEstimate": 227,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p2-c2",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 2,
+      "section": "Section 2",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "r 2–3 minutes until the noodles are tender and the sauce is evenly distributed.\nGarnish with spring onion and serve hot. SECTION 2 – PASTA\n5. Creamy White Sauce Pasta\n2 servings | 25 minutes | Easy\nIngredients\n1½ cups pasta\n1 tbsp butter\n1 tbsp all-purpose flour (maida)\n1¼ cups milk\n¼ cup grated cheese\n¼ cup chopped capsicum\n¼ cup sweet corn (optional)\nSalt and black pepper to taste\n½ tsp mixed herbs\nPreparation and cooking method\nBoil pasta in salted water according to the packet instructions. Reserve ¼ cup pasta water, then drain.\nMelt butter in a pan over low heat. Add flour and stir for about 1 minute without browning it.\nGradually add milk while whisking to prevent lumps.\nCook until the sauce thickens. Add cheese, salt, pepper and mixed herbs.\nAdd capsicum and corn; cook for 2–3 minutes.\nMix in the cooked pasta. Add a little reserved pasta water if the sauce is too thick.\nServe war",
+      "tokenEstimate": 211,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p3-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 3,
+      "section": "Section 3",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "m.\n6. Tomato Red Sauce Pasta\n2 servings | 25 minutes | Easy\nIngredients\n1½ cups pasta\n1 tbsp olive oil or regular cooking oil\n3 medium tomatoes, finely chopped or puréed\n3 garlic cloves, minced\n½ small onion, chopped\n1 tbsp tomato paste or ketchup (optional)\n½ tsp chilli flakes\n½ tsp mixed herbs\nSalt and pepper to taste\nPreparation and cooking method\nBoil pasta in salted water according to packet instructions. Drain and reserve a little pasta water.\nHeat oil in a pan. Sauté onion until soft, then add garlic.\nAdd tomatoes and cook for 8–10 minutes until pulpy.\nMix in tomato paste if using, chilli flakes, herbs, salt and pepper.\nAdd a splash of pasta water if the sauce is too thick.\nToss in the cooked pasta and coat evenly.\nSimmer for 1–2 minutes and serve.\n7. Vegetable Masala Pasta\n2 servings | 25 minutes | Easy\nIngredients\n1½ cups pasta\n1 tbsp oil\n½ small onion, chopped\n1 small tomato, chopped\n¼ cup capsicum\n¼ cup carrot, finely chopped\n¼ cup peas\n½ tsp ginger-garlic paste\n¼ tsp turmeric\n½ tsp red chilli powder\n½ tsp garam masala\nSalt to taste\nPreparation and cooking method\nBoil pasta in salted water until just tender. Drain and set aside.\nHeat oil in a pan. Add onion and sauté until translucent.\nAdd ginger-garlic paste and cook for 30 seconds.\nAdd carrot, peas and capsicum. Cook for 3–4 minutes.\nAdd tomato, turmeric, chilli powder, garam masala and salt. Cook until the tomato softens.\nAdd the boiled pasta and toss gently until coated.\nCook for another 1–2 minutes and serve hot.",
+      "tokenEstimate": 351,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p3-c2",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 3,
+      "section": "Section 3",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "until the tomato softens.\nAdd the boiled pasta and toss gently until coated.\nCook for another 1–2 minutes and serve hot. SECTION 3 – PANEER\n8. Paneer Butter Masala\n3 servings | 35 minutes | Medium\nIngredients\n250 g paneer, cubed\n2 medium tomatoes, chopped\n1 medium onion, chopped\n1 tbsp butter\n1 tsp oil\n1 tsp ginger-garlic paste\n8–10 cashews (optional)\n½ tsp red chilli powder\n½ tsp garam masala\n¼ tsp turmeric\n¼ cu",
+      "tokenEstimate": 99,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p4-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 4,
+      "section": "Section 4",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "p milk or 2 tbsp cream\nSalt to taste\nKasuri methi, crushed (optional)\nPreparation and cooking method\nSoak cashews in warm water for 10 minutes, if using.\nHeat oil and half the butter. Cook onion until soft.\nAdd ginger-garlic paste and tomatoes. Cook until the tomatoes soften.\nAdd cashews and a little water, then cool slightly and blend to a smooth paste.\nReturn the paste to the pan. Add turmeric, chilli powder, garam masala and salt.\nSimmer for 5–7 minutes, adding water to adjust thickness.\nAdd paneer and simmer gently for 3–4 minutes.\nStir in milk or cream, remaining butter and kasuri methi. Do not boil vigorously after adding dairy.\n9. Kadai Paneer\n3 servings | 30 minutes | Medium\nIngredients\n250 g paneer, cubed\n1 capsicum, sliced\n1 onion, sliced\n2 tomatoes, chopped\n1 tsp ginger-garlic paste\n1 tbsp oil\n1 tsp coriander seeds, crushed\n½ tsp cumin seeds\n½ tsp red chilli powder\n½ tsp garam masala\nSalt to taste\nCoriander leaves\nPreparation and cooking method\nHeat oil in a kadai. Add cumin seeds and crushed coriander seeds.\nAdd onion and sauté until lightly golden.\nAdd ginger-garlic paste and cook briefly.\nAdd tomatoes, chilli powder and salt. Cook until the tomatoes become soft.\nAdd capsicum and cook for 2–3 minutes, keeping it slightly crisp.\nAdd paneer and garam masala. Toss gently so the cubes do not break.\nCook for 2–3 minutes, garnish with coriander and serve.\n10. Palak Paneer\n3 servings | 30 minutes | Medium\nIngredients\n250 g paneer, cubed\n3 cups spinach leaves, washed\n1 small onion, chopped\n1 tomato, chopped\n1 tsp ginger-garlic paste\n1 tbsp oil or butter\n¼ tsp turmeric\n½ tsp cumin seeds\n½ tsp garam masala\nSalt to taste\n1 tbsp cream (optional)\nPreparation and cooking method\nBlanch spinach in boiling water for about 1 minute, then transfer to cold water.\nDrain and ble",
+      "tokenEstimate": 407,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p5-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 5,
+      "section": "Section 5",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "nd spinach into a smooth purée.\nHeat oil or butter. Add cumin seeds and onion; sauté until soft.\nAdd ginger-garlic paste and tomato. Cook until the tomato softens.\nAdd turmeric and salt, then stir in the spinach purée.\nSimmer gently for 4–5 minutes. Add a little water if needed.\nAdd paneer and garam masala. Simmer for 2–3 minutes.\nFinish with cream if desired and serve.\n11. Paneer Bhurji\n2–3 servings | 20 minutes | Easy\nIngredients\n250 g paneer, crumbled\n1 onion, finely chopped\n1 tomato, finely chopped\n½ capsicum, chopped (optional)\n1 tsp oil or butter\n½ tsp cumin seeds\n½ tsp ginger-garlic paste\n¼ tsp turmeric\n½ tsp red chilli powder\n½ tsp garam masala\nSalt to taste\nCoriander leaves\nPreparation and cooking method\nHeat oil or butter in a pan. Add cumin seeds.\nAdd onion and sauté until soft.\nAdd ginger-garlic paste and cook for 30 seconds.\nAdd tomato, capsicum, turmeric, chilli powder and salt.\nCook until the tomato softens and the mixture thickens.\nAdd crumbled paneer and garam masala.\nMix gently and cook for 2–3 minutes. Garnish with coriander.\n12. Chilli Paneer (Dry)\n3 servings | 25 minutes | Medium\nIngredients\n250 g paneer, cubed\n½ capsicum, cubed\n1 small onion, cubed\n1 tbsp oil\n1 tbsp cornflour\n1 tbsp water\n1 tbsp soy sauce\n1 tbsp chilli sauce\n1 tbsp tomato ketchup\n1 tsp vinegar (optional)\n2 garlic cloves, chopped\n1 tsp sesame seeds or spring onion (optional)\nPreparation and cooking method\nToss paneer with cornflour and 1 tbsp water until lightly coated.\nHeat a little oil and lightly pan-fry paneer until golden on the sides. Remove.\nIn the same pan, add remaining oil and garlic.\nAdd onion and capsicum; stir-fry on medium-high heat for 2 minutes.\nMix soy sauce, chilli sauce, ketchup and optional vinegar in a small bowl.\nAdd the sauce mixture to the pan and stir.\nRetur",
+      "tokenEstimate": 410,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p6-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 6,
+      "section": "Section 6",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "n paneer and toss until coated. Cook for 1–2 minutes.\nGarnish with sesame seeds or spring onion and serve.\n13. Paneer Tikka\n3 servings | 35 minutes plus optional marination | Medium\nIngredients\n250 g paneer, cubed\n½ cup thick curd (yogurt)\n½ capsicum, cubed\n1 small onion, cubed\n1 tsp ginger-garlic paste\n½ tsp red chilli powder\n½ tsp turmeric\n½ tsp garam masala\n½ tsp roasted cumin powder\n1 tsp lemon juice\n1 tbsp oil\nSalt to taste\nPreparation and cooking method\nWhisk curd with ginger-garlic paste, spices, lemon juice, oil and salt.\nAdd paneer, capsicum and onion. Coat gently with the marinade.\nMarinate for 20–30 minutes in the refrigerator, if time permits.\nThread paneer and vegetables onto skewers, or arrange on a lined baking tray.\nCook in a preheated oven at 200°C for about 12–15 minutes, turning once, until lightly charred. Alternatively, pan-grill on medium heat.\nCheck that the vegetables are cooked to your liking without drying out the paneer.\nServe with mint chutney and lemon.",
+      "tokenEstimate": 220,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p6-c2",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 6,
+      "section": "Section 6",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "t.\nCheck that the vegetables are cooked to your liking without drying out the paneer.\nServe with mint chutney and lemon. SECTION 4 – DAL\n14. Dal Tadka\n3 servings | 35 minutes | Easy\nIngredients\n½ cup toor dal\n¼ cup moong dal (optional; or use more toor dal)\n3 cups water, plus extra as needed\n1 small onion, chopped\n1 tomato, chopped\n1 tsp ginger-garlic paste\n½ tsp turmeric\n½ tsp cumin seeds\n1 tbsp ghee or oil\n½ tsp red chilli powder\nSalt to taste\nCoriander leaves\nPreparation and cooking method\nRinse the dals until the water runs mostly clear.\nPressure-cook with water and turmeric until soft, following your cooker instructions. Let pressure release safely.\nMash the cooked dal lightly and adjust consistency with water.\nHeat ghee in a pan. Add cumin seeds.\nAdd onion and sauté until soft. Add ginger-garlic paste.\nAdd tomato, chilli powder and salt. Cook until the tomato breaks down.\nPour the tempering into the dal",
+      "tokenEstimate": 212,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p7-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 7,
+      "section": "Section 7",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "and simmer for 4–5 minutes.\nGarnish with coriander and serve with rice or roti.\n15. Dal Fry\n3 servings | 35 minutes | Easy\nIngredients\n¾ cup toor dal\n3 cups water\n1 small onion, chopped\n1 tomato, chopped\n1 tsp ginger-garlic paste\n½ tsp turmeric\n½ tsp cumin seeds\n1 tbsp ghee or oil\n½ tsp red chilli powder\n½ tsp garam masala\nSalt to taste\nCoriander leaves\nPreparation and cooking method\nRinse the dal and pressure-cook with water and turmeric until soft.\nMash the cooked dal and set aside.\nHeat ghee or oil in a pan. Add cumin seeds.\nAdd onion and sauté until golden. Add ginger-garlic paste.\nAdd tomato, chilli powder, garam masala and salt. Cook until soft.\nAdd the cooked dal and mix well.\nSimmer for 5–7 minutes, adding water to reach the desired consistency.\nGarnish with coriander and serve.\n16. Dal Makhani\n4 servings | 60–75 minutes | Medium\nIngredients\n¾ cup whole black urad dal\n¼ cup rajma (kidney beans)\n4 cups water for cooking, plus soaking water\n1 small onion, finely chopped\n2 tomatoes, puréed\n1 tsp ginger-garlic paste\n1 tbsp butter\n1 tsp oil\n½ tsp red chilli powder\n½ tsp garam masala\n2 tbsp cream (optional)\nSalt to taste\nPreparation and cooking method\nWash urad dal and rajma. Soak in plenty of water for 8 hours or overnight; discard soaking water.\nPressure-cook with fresh water until both are completely soft. Follow the appliance instructions and allow pressure to release naturally.\nLightly mash some of the cooked beans to thicken the dal.\nHeat oil and butter in a heavy pan. Add onion and cook until soft.\nAdd ginger-garlic paste, then tomato purée. Cook until the mixture thickens.\nAdd chilli powder and salt. Stir in the cooked dal and enough cooking liquid.\nSimmer gently for at least 20–30 minutes, stirring occasionally and adding water if needed.\nAdd garam masala and",
+      "tokenEstimate": 413,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p8-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 8,
+      "section": "Section 8",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "optional cream. Serve hot.\n17. Moong Dal\n3 servings | 25 minutes | Easy\nIngredients\n¾ cup yellow moong dal\n3 cups water\n½ tsp turmeric\n½ tsp cumin seeds\n1 small tomato, chopped\n1 small onion, chopped (optional)\n1 tsp ghee or oil\n¼ tsp red chilli powder\nSalt to taste\nCoriander leaves\nPreparation and cooking method\nRinse moong dal thoroughly.\nAdd dal, water and turmeric to a pot or pressure cooker. Cook until soft.\nHeat ghee or oil in a small pan. Add cumin seeds.\nAdd optional onion and tomato; cook until soft.\nAdd chilli powder and salt.\nStir the tempering into the cooked dal.\nSimmer for 3–4 minutes, adjusting the water for a soup-like or thicker consistency.\nGarnish with coriander and serve with rice or roti.\n18. Masoor Dal\n3 servings | 25 minutes | Easy\nIngredients\n¾ cup red masoor dal\n3 cups water\n½ tsp turmeric\n1 tbsp oil or ghee\n½ tsp cumin seeds\n1 small onion, chopped\n1 tomato, chopped\n1 tsp ginger-garlic paste\n½ tsp red chilli powder\n½ tsp coriander powder\nSalt to taste\nCoriander leaves\nPreparation and cooking method\nRinse masoor dal until the water is mostly clear.\nCook with water and turmeric until soft, about 15–20 minutes in a pot; pressure-cook if preferred.\nHeat oil or ghee in a pan. Add cumin seeds.\nAdd onion and sauté until translucent.\nAdd ginger-garlic paste and tomato. Cook until the tomato softens.\nAdd chilli powder, coriander powder and salt.\nAdd cooked dal and simmer for 4–5 minutes. Add water if needed.\nGarnish with coriander and serve with rice, roti or naan.",
+      "tokenEstimate": 350,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p8-c2",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 8,
+      "section": "Section 8",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "dd cooked dal and simmer for 4–5 minutes. Add water if needed.\nGarnish with coriander and serve with rice, roti or naan. General Cooking and Food-Safety Tips\nRead the full recipe before starting and prepare all ingredients in advance.\nWash vegetables, herbs and hands before cooking. Use clean utensils and surfaces.\nAdjust chilli, salt and spices to personal taste; the quantities in this guide are starting poin",
+      "tokenEstimate": 88,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    },
+    {
+      "chunkId": "doc-dc84f2fdd574-p9-c1",
+      "documentId": "doc-dc84f2fdd574",
+      "documentName": "ChefGenie_18_Recipes (1)",
+      "userId": null,
+      "scope": "public",
+      "pageNumber": 9,
+      "section": "Section 9",
+      "cuisine": "Custom",
+      "recipeCategory": "Uploaded Recipes",
+      "dietaryTags": [],
+      "text": "ts.\nCooking times vary with stove heat, cookware, ingredient size and appliance model.\nFollow the packet instructions for noodles and pasta, and avoid overcooking.\nKeep dairy products and cooked leftovers refrigerated promptly. Do not leave perishable food at room temperature for extended periods.\nReheat leftovers thoroughly and avoid repeatedly cooling and reheating the same food.\nCheck packaged sauces, cheese and seasonings for allergens and dietary suitability.\nPressure cook beans and dals until fully tender; follow the pressure cooker's safety instructions.\nFor allergies, check every ingredient label and avoid cross-contact with utensils and cooking surfaces.\nNote: Recipe quantities are approximate and can be adjusted for taste, serving size and ingredient availability.",
+      "tokenEstimate": 143,
+      "createdAt": "2026-12-29T09:36:57.255Z"
+    }
+  ],
+  "recipeRatings": [],
+  "agentExecutionLogs": [
+    {
+      "userId": "usr-16572d3efb22",
+      "agentName": "Admin Document Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-2080f1eeb51c",
+      "createdAt": "2026-12-29T16:54:26.469Z"
+    },
+    {
+      "userId": "usr-963b3f223c26",
+      "agentName": "Document-Only Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-a4006dddf591",
+      "createdAt": "2026-12-29T09:39:24.450Z"
+    },
+    {
+      "userId": "usr-963b3f223c26",
+      "agentName": "Document-Only Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-318b26bfcef3",
+      "createdAt": "2026-12-29T09:39:20.854Z"
+    },
+    {
+      "userId": "usr-16572d3efb22",
+      "agentName": "Document-Only Recipe Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-55b8e5d7003f",
+      "createdAt": "2026-12-29T09:38:04.256Z"
+    },
+    {
+      "userId": "usr-16572d3efb22",
+      "agentName": "Document-Only Recipe Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-0b917879ba6e",
+      "createdAt": "2026-12-29T09:37:10.627Z"
+    },
+    {
+      "userId": "usr-dcebe0edcd80",
+      "agentName": "Document-Only Recipe Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-a3439908a62e",
+      "createdAt": "2026-12-29T06:43:30.580Z"
+    },
+    {
+      "userId": "usr-dcebe0edcd80",
+      "agentName": "Document-Only Recipe Assistant",
+      "intent": "strict_document_qa",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-d666603e9958",
+      "createdAt": "2026-12-29T06:43:26.849Z"
+    },
+    {
+      "userId": "usr-f1625753038d",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "recipe_discovery",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-bd191bd4788f",
+      "createdAt": "2026-12-29T05:52:43.761Z"
+    },
+    {
+      "userId": "usr-f1625753038d",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "function_call",
+      "toolName": "searchRecipes",
+      "argumentsSummary": "{\"cuisine\":\"Indian\",\"ingredients\":[\"tomatoes\",\"onions\",\"potatoes\",\"rice\"],\"maxTime\":35}",
+      "status": "success",
+      "durationMs": 2,
+      "id": "alog-249ce7981ebd",
+      "createdAt": "2026-12-29T05:52:40.449Z"
+    },
+    {
+      "userId": "usr-e1a01dbc7482",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "recipe_discovery",
+      "status": "error",
+      "durationMs": 0,
+      "errorMessage": "Gemini API rate limit reached. Please try again shortly or check your quota in Settings > Secrets.",
+      "id": "alog-2e6418e72ec2",
+      "createdAt": "2026-12-29T05:51:20.691Z"
+    },
+    {
+      "userId": "usr-a1b859c4c7a6",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "recipe_discovery",
+      "status": "error",
+      "durationMs": 0,
+      "errorMessage": "Gemini API rate limit reached. Please try again shortly or check your quota in Settings > Secrets.",
+      "id": "alog-40b702c277f2",
+      "createdAt": "2026-12-29T05:48:50.575Z"
+    },
+    {
+      "userId": "usr-bbd771a80265",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "recipe_discovery",
+      "status": "error",
+      "durationMs": 0,
+      "errorMessage": "Gemini API rate limit reached. Please try again shortly or check your quota in Settings > Secrets.",
+      "id": "alog-b4c6402585a4",
+      "createdAt": "2026-12-29T05:27:51.926Z"
+    },
+    {
+      "userId": "usr-2f8f34de552b",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "recipe_discovery",
+      "status": "error",
+      "durationMs": 0,
+      "errorMessage": "503 gemini-helium is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.",
+      "id": "alog-48b6c25a1d53",
+      "createdAt": "2026-12-29T05:26:59.363Z"
+    },
+    {
+      "userId": "usr-ee2bf69eae89",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "recipe_discovery",
+      "status": "success",
+      "durationMs": 0,
+      "id": "alog-3fb0c0a257f2",
+      "createdAt": "2026-12-29T05:21:16.881Z"
+    },
+    {
+      "userId": "usr-ee2bf69eae89",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "function_call",
+      "toolName": "searchRecipes",
+      "argumentsSummary": "{\"cuisine\":\"Mediterranean\",\"dietary\":\"Vegetarian\",\"maxTime\":35,\"query\":\"tomato rice potato\"}",
+      "status": "success",
+      "durationMs": 1,
+      "id": "alog-33beacffb304",
+      "createdAt": "2026-12-29T05:21:01.130Z"
+    },
+    {
+      "userId": "usr-ee2bf69eae89",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "function_call",
+      "toolName": "searchRecipes",
+      "argumentsSummary": "{\"cuisine\":\"Indian\",\"dietary\":\"Vegetarian\",\"maxTime\":35,\"query\":\"potato tomato rice\"}",
+      "status": "success",
+      "durationMs": 2,
+      "id": "alog-a258393ae87d",
+      "createdAt": "2026-12-29T05:21:01.129Z"
+    },
+    {
+      "userId": "usr-ee2bf69eae89",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "function_call",
+      "toolName": "searchRecipes",
+      "argumentsSummary": "{\"dietary\":\"Vegetarian\",\"ingredients\":[\"tomatoes\",\"onions\",\"potatoes\",\"rice\"],\"maxTime\":35}",
+      "status": "success",
+      "durationMs": 3,
+      "id": "alog-041b9fc78575",
+      "createdAt": "2026-12-29T05:21:01.127Z"
+    },
+    {
+      "userId": "usr-16572d3efb22",
+      "agentName": "Recipe Discovery Agent",
+      "intent": "function_call",
+      "toolName": "searchRecipes",
+      "argumentsSummary": "{\"dietary\":\"Vegetarian\",\"limit\":5,\"maxTime\":35,\"query\":\"pasta\"}",
+      "status": "success",
+      "durationMs": 3,
+      "id": "alog-cc0e023d331e",
+      "createdAt": "2026-12-29T05:19:13.188Z"
+    }
+  ],
+  "checkpointSubmissions": [
+    {
+      "id": "cp-1",
+      "checkpointNumber": 1,
+      "title": "Checkpoint 1: Planning, User Stories, Screens & Architecture",
+      "description": "Complete requirements document, 15 user stories, 18 screen specifications, system/RAG/agent architecture, 15-collection MongoDB schema, API design, and folder roadmap.",
+      "studentId": "system-seed",
+      "studentName": "ChefGenie Team",
+      "status": "Pending Verification",
+      "deliverables": [
+        "15 end-to-end user stories documented",
+        "18 responsive screens designed & routed",
+        "React -> Express -> Orchestration -> Gemini/DB/Vector architecture",
+        "15-collection database schema defined",
+        "REST & SSE API contract specified",
+        "Modular frontend and backend folder structure established"
+      ],
+      "evidenceNotes": "Full interactive architecture documentation and ER schema available inside the Architecture & Docs view.",
+      "testResultsSummary": "Route inventory and TypeScript schema compilation passed.",
+      "updatedAt": "2026-12-29T05:09:15.409Z",
+      "submittedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "cp-2",
+      "checkpointNumber": 2,
+      "title": "Checkpoint 2: AI Chatbot with Streaming & Conversation Memory",
+      "description": "Real-time Server-Sent Events (SSE) Gemini Flash chatbot with persistent multi-session history, summarization, rename/delete/search, retry, recipe cards, and markdown rendering.",
+      "studentId": "system-seed",
+      "studentName": "ChefGenie Team",
+      "status": "In Progress",
+      "deliverables": [
+        "SSE streaming endpoint via server-side @google/genai",
+        "Multi-session CRUD (create, rename, delete, search)",
+        "Conversation memory & automatic summarization",
+        "Structured recipe cards embedded in assistant replies",
+        "Markdown support & retry recovery"
+      ],
+      "evidenceNotes": "Streaming endpoint wired at /api/chat/stream with AbortController cancellation and DB persistence.",
+      "testResultsSummary": "Ready for mentor live streaming verification.",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "cp-3",
+      "checkpointNumber": 3,
+      "title": "Checkpoint 3: Advanced RAG & Cooking Knowledge Base",
+      "description": "Document upload/ingestion pipeline (TXT/MD/DOCX/PDF/OCR), chunking, embeddings, hybrid vector + BM25 retrieval, query rewriting, decomposition, reranking, contextual compression, citations, and Precision@K/Recall@K/MRR evaluation.",
+      "studentId": "system-seed",
+      "studentName": "ChefGenie Team",
+      "status": "In Progress",
+      "deliverables": [
+        "Multi-format ingestion & Gemini OCR support",
+        "Hybrid semantic + keyword retrieval with RRF fusion",
+        "Query rewriting, decomposition & reranking",
+        "Verifiable source citations with document name & page number",
+        "Retrieval evaluation benchmark (Precision@K, Recall@K, MRR)",
+        "Private user document isolation & access control"
+      ],
+      "evidenceNotes": "4 curated cooking knowledge documents seeded and searchable. Users can upload, re-index, and delete private files.",
+      "testResultsSummary": "Built-in evaluation suite executable from the Knowledge Base screen.",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "cp-4",
+      "checkpointNumber": 4,
+      "title": "Checkpoint 4: Intelligent AI Features & Weekly Meal Planner",
+      "description": "Zod-validated structured JSON 7-day meal planner, nutrition & calorie estimator with Recharts visualization, ingredient substitution, food image recognition, grocery list generator, and hybrid recipe recommendations.",
+      "studentId": "system-seed",
+      "studentName": "ChefGenie Team",
+      "status": "In Progress",
+      "deliverables": [
+        "7-day meal plan generated with Gemini structured JSON schema & Zod validation",
+        "Interactive Mon–Sun timetable with replace/regenerate/save/export",
+        "One-click Grocery List aggregation, deduplication & pantry subtraction",
+        "AI Nutrition estimator with clearly labeled estimates & macro charts",
+        "Allergy-aware Ingredient Substitution engine",
+        "Multimodal Food Image Recognition with uncertainty notes",
+        "Hybrid personalized recommendation engine with allergy filtering"
+      ],
+      "evidenceNotes": "All Checkpoint 4 screens wired to real Express APIs and Gemini Flash.",
+      "testResultsSummary": "Ready for mentor verification with sample diet inputs and uploaded dish photos.",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    },
+    {
+      "id": "cp-5",
+      "checkpointNumber": 5,
+      "title": "Checkpoint 5: Gemini Function Calling, AI Agents & Automation",
+      "description": "Central agent orchestrator routing across 7 specialized agents and 15 validated Gemini function-calling backend tools with execution audit logs, workflow automations, and security controls.",
+      "studentId": "system-seed",
+      "studentName": "ChefGenie Team",
+      "status": "In Progress",
+      "deliverables": [
+        "7 specialized AI agents routed via central orchestrator",
+        "15 Zod-validated backend tools exposed to Gemini function calling",
+        "Tool-call audit logging in agentExecutionLogs collection",
+        "Automatic grocery/pantry/recommendation update workflows",
+        "Server-side auth, role-based access control & rate limiting"
+      ],
+      "evidenceNotes": "Live tool traces appear directly inside chat responses and Admin Dashboard audit logs.",
+      "testResultsSummary": "Ready for mentor multi-tool chaining review.",
+      "updatedAt": "2026-12-29T05:09:15.409Z"
+    }
+  ],
+  "mentorReviews": [],
+  "systemConfig": {
+    "allowRegistration": true,
+    "defaultStrictDocumentOnly": true,
+    "maxUploadMb": 10,
+    "aiModel": "gemini-3.5-flash-lite",
+    "maintenanceNotice": "",
+    "updatedAt": "2026-12-29T09:26:21.953Z",
+    "updatedBy": "adityaangadi1710@gmail.com"
+  },
+  "supportTickets": [],
+  "securityAuditLogs": [
+    {
+      "actorId": "usr-16572d3efb22",
+      "actorEmail": "adityaangadi1710@gmail.com",
+      "category": "auth",
+      "action": "login_success",
+      "status": "success",
+      "detail": "Signed in as admin.",
+      "id": "sec-7b6f2626121b",
+      "createdAt": "2026-12-29T09:36:35.404Z"
+    },
+    {
+      "actorId": "usr-16572d3efb22",
+      "actorEmail": "adityaangadi1710@gmail.com",
+      "category": "config",
+      "action": "system_config_updated",
+      "status": "success",
+      "detail": "Updated system settings (registration=true, strictDefault=true, model=gemini-3.5-flash-lite).",
+      "id": "sec-665179e3582f",
+      "createdAt": "2026-12-29T09:26:21.953Z"
+    },
+    {
+      "actorId": "usr-16572d3efb22",
+      "actorEmail": "adityaangadi1710@gmail.com",
+      "category": "content",
+      "action": "recipe_deleted",
+      "target": "Smoke Test Masala",
+      "status": "success",
+      "detail": "Removed recipe from catalog.",
+      "id": "sec-b8d4d8e86701",
+      "createdAt": "2026-12-29T09:26:21.932Z"
+    },
+    {
+      "actorId": "usr-16572d3efb22",
+      "actorEmail": "adityaangadi1710@gmail.com",
+      "category": "content",
+      "action": "recipe_created",
+      "target": "Smoke Test Masala",
+      "status": "success",
+      "detail": "Added catalog recipe (Indian, Dinner).",
+      "id": "sec-9bf8ce54a0ae",
+      "createdAt": "2026-12-29T09:26:21.929Z"
+    },
+    {
+      "actorId": "usr-16572d3efb22",
+      "actorEmail": "adityaangadi1710@gmail.com",
+      "category": "data_tools",
+      "action": "database_export",
+      "status": "success",
+      "detail": "Exported sanitized workspace snapshot (password hashes excluded).",
+      "id": "sec-ccc65c92833a",
+      "createdAt": "2026-12-29T09:26:21.901Z"
+    },
+    {
+      "actorId": "usr-ab238910198d",
+      "actorEmail": "smoke-verify-admin-1798536371614@example.com",
+      "category": "auth",
+      "action": "user_registered",
+      "status": "success",
+      "detail": "New user account created.",
+      "id": "sec-27462d2322f3",
+      "createdAt": "2026-12-29T09:26:11.691Z"
+    },
+    {
+      "actorId": "usr-1a1a476defcc",
+      "actorEmail": "smoke-verify-admin-1798536354971@example.com",
+      "category": "auth",
+      "action": "user_registered",
+      "status": "success",
+      "detail": "New user account created.",
+      "id": "sec-98ab84366842",
+      "createdAt": "2026-12-29T09:25:55.080Z"
+    }
+  ],
+  "adminBootstrap": {
+    "claimed": true,
+    "claimedAt": "2026-12-29T07:23:07.914Z",
+    "adminEmail": "adityaangadi1710@gmail.com"
+  }
+}

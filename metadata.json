@@ -1,0 +1,6 @@
+{
+  "name": "ChefGenie",
+  "description": "Global AI recipe assistant with live web search, dish photography, persistent chat history, weekly meal planning, nutrition tracking, and food image recognition.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
